@@ -435,9 +435,14 @@ section{padding:64px 20px;position:relative;}
 
 /* ============ 푸터 ============ */
 footer{
-  background:var(--wood-dark);color:#cbb98d;
-  text-align:center;padding:30px 20px;
-  font-family:'Nanum Gothic Coding',monospace;font-size:12.5px;
+  background:var(--wood-dark);
+  color:#f3e7c4;
+  text-align:center;
+  padding:26px 20px;
+  font-family:'Gowun Dodum', sans-serif;
+  font-size:16px;
+  font-weight:600;
+  letter-spacing:.5px;
 }
 
 /* ============ 반응형 ============ */
@@ -612,7 +617,7 @@ footer{
 </section>
 
 <footer>
-  📚 우리 학교 도서관 · 독서 학점제 · 문의는 도서관으로 찾아와 주세요
+  📚 천안오성고 글벗도서관 &nbsp;|&nbsp; ⏰ 활동 마감은 <strong>7/12까지</strong>
 </footer>
 
 <script>
@@ -687,7 +692,7 @@ function calculate(){
   const msg = document.getElementById('result-msg');
   if(total >= 100){
     msg.className = 'result-msg done';
-    msg.innerHTML = `<div class="stamp-mini">수료<br>완료</div><div><b>축하해요! 100학점을 모두 채웠어요.</b><br>도서관에 방문해서 수료증과 매점 상품권을 받아가세요.</div>`;
+    msg.innerHTML = `<div class="stamp-mini">수료<br>완료</div><div><b>축하해요! 100학점을 모두 채웠어요.</b><br>도서관에서 수료증과 매점 상품권을 선물해드립니다.</div>`;
   } else {
     const missing = 100 - total;
     const booksNeeded = Math.ceil(missing/20);
